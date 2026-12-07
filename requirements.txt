@@ -1,3 +1,7 @@
 tensorflow>=2.16.0
 numpy>=1.26.0
 matplotlib>=3.8.0
+gradio>=4.0.0
+huggingface_hub<1.0
+pydantic<2.10
+pillow>=10.0.0
