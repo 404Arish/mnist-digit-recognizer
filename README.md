@@ -22,7 +22,7 @@ A Convolutional Neural Network (CNN) built with TensorFlow/Keras to classify han
    git clone [https://github.com/404Arish/mnist-digit-recognizer.git](https://github.com/404Arish/mnist-digit-recognizer.git)
    cd mnist-digit-recognizer
    ```
-2. Launch the interactive drawing app:
+2. Launch the interactive drawing app in a virtual environment:
    ```bash
-   python app.py
+   .\venv\Scripts\python.exe app.py
    ```
