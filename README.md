@@ -12,6 +12,9 @@ A Convolutional Neural Network (CNN) built with TensorFlow/Keras to classify han
 
 ![Training Metrics](assets/training_metrics.png)
 
+##Demo
+![running the demo](assets/DIGIT_RECOGNIZER.png)
+
 ## How to Run
 
 1. Clone the repository:
